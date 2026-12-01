@@ -1,0 +1,6 @@
+{
+  "name": "RentaAdat",
+  "description": "Platform sewa pakaian adat terpercaya se-Malang Raya untuk konsumen dan sanggar vendor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

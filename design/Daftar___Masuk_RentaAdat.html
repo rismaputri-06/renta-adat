@@ -1,0 +1,344 @@
+<!DOCTYPE html><html class="h-full" lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_blank" name="shell-type"><title>RentaAdat</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#acf4a4", "surface-bright": "#fcf9f8", "secondary-fixed": "#ffe08e", "on-error-container": "#93000a", "on-background": "#1b1c1c", "on-surface-variant": "#574142", "on-tertiary-fixed-variant": "#0c5216", "outline-variant": "#debfbf", "background": "#fcf9f8", "surface-container-lowest": "#ffffff", "surface-tint": "#a93441", "on-primary-container": "#ff9da0", "surface-variant": "#e5e2e1", "secondary-container": "#fed255", "inverse-surface": "#303030", "on-primary-fixed-variant": "#881c2b", "primary-fixed": "#ffdada", "on-tertiary": "#ffffff", "on-secondary-fixed-variant": "#584400", "inverse-primary": "#ffb3b4", "error-container": "#ffdad6", "primary-container": "#8b1e2d", "on-tertiary-fixed": "#002203", "surface-container": "#f0eded", "on-primary-fixed": "#40000b", "on-tertiary-container": "#84c97e", "surface-container-highest": "#e5e2e1", "on-primary": "#ffffff", "surface-container-high": "#eae7e7", "on-error": "#ffffff", "outline": "#8b7171", "tertiary-container": "#0f5518", "inverse-on-surface": "#f3f0ef", "primary": "#6b0119", "secondary-fixed-dim": "#ecc246", "primary-fixed-dim": "#ffb3b4", "error": "#ba1a1a", "surface": "#fcf9f8", "on-surface": "#1b1c1c", "on-secondary-fixed": "#241a00", "on-secondary-container": "#735a00", "on-secondary": "#ffffff", "secondary": "#755b00", "surface-container-low": "#f6f3f2", "tertiary-fixed-dim": "#91d78a", "tertiary": "#003c0a", "surface-dim": "#dcd9d9" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin-desktop": "3rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-2xl": "3rem", "space-xl": "2rem", "gutter": "1rem", "margin-tablet": "2rem", "space-md": "1rem", "gutter-tablet": "1.5rem", "margin": "1rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "price-headline": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"] }, "fontSize": { "price-headline": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "800" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-full antialiased pt-safe pb-safe"><main class="flex flex-col relative w-full bg-surface min-h-screen"><div class="flex flex-col w-full pb-10">
+<!-- Visual Brand Banner with Heritage Framing -->
+<div class="relative w-full overflow-hidden bg-primary px-margin py-8 rounded-b-3xl shadow-md">
+<!-- Subtle Batik Kawung Geometric Pattern Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none flex flex-wrap gap-4 -rotate-12 scale-125">
+<svg class="w-full h-full text-secondary-fixed" fill="currentColor" viewBox="0 0 100 100">
+<pattern height="20" id="kawung-motif" patternUnits="userSpaceOnUse" width="20">
+<circle cx="2" cy="2" fill="none" r="6" stroke="currentColor" stroke-width="1.2"></circle>
+<circle cx="18" cy="2" fill="none" r="6" stroke="currentColor" stroke-width="1.2"></circle>
+<circle cx="2" cy="18" fill="none" r="6" stroke="currentColor" stroke-width="1.2"></circle>
+<circle cx="18" cy="18" fill="none" r="6" stroke="currentColor" stroke-width="1.2"></circle>
+<circle cx="10" cy="10" fill="currentColor" r="2.5"></circle>
+</pattern>
+<rect fill="url(#kawung-motif)" height="100" width="100"></rect>
+</svg>
+</div>
+<!-- Soft Golden Radial Ambient Depth -->
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-secondary/30 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col items-center text-center z-10">
+<!-- Crest Icon Pill -->
+<div class="bg-surface-container-lowest px-4 py-2 rounded-2xl shadow-md mb-3 flex items-center justify-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0uDWBV-iCA7DKys4P36qzi7L_ca1BHYqSHLX4XtwH8IRJKUjU0AL3MD_33Y7rO_0Kzveb2P3AFmejFbqc0_gPnS5uxIgppxON8KpaIgA1uIL5XYbFaVtIQKsf86Yke8--9QFTMggpgAajQ8jT6JlgEAEJ2Otq8p1vdXRhmNySe0wp_kSHfY_SIgFAD45gjTyuAFIqmWKFzPQoL9XwtiKl0bw98sa2Thc4QqTwM0cxCSvW8cTYzwMl" alt="RentaAdat Logo" class="h-9 w-auto object-contain"></div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container/80 text-secondary-fixed mb-2">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Malang Raya Heritage</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary">
+        RentaAdat
+      </h1>
+<p class="font-body-md text-body-md text-primary-fixed mt-1 max-w-xs leading-snug">
+        Platform Sewa Pakaian Adat Terpercaya Se-Kota Malang, Batu, &amp; Kabupaten
+      </p>
+</div>
+</div>
+<!-- Content Container -->
+<div class="px-margin -mt-4 z-20 flex flex-col gap-5">
+<!-- Segmented Tab Control [Masuk / Daftar] -->
+<div class="w-full bg-surface-container-high p-1 rounded-xl flex items-center shadow-sm">
+<button class="w-1/2 py-2.5 rounded-lg text-center font-label-lg text-label-lg text-on-surface-variant transition-all duration-200" id="tab-login" onclick="switchAuthTab('login')" type="button">
+        Masuk
+      </button>
+<button class="w-1/2 py-2.5 rounded-lg text-center font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all duration-200" id="tab-register" onclick="switchAuthTab('register')" type="button">
+        Daftar
+      </button>
+</div>
+<!-- Main Card Body -->
+<div class="w-full bg-surface-container-lowest rounded-2xl p-5 shadow-sm flex flex-col gap-5">
+<!-- Role Selection Section -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface">Pilih Peran Akun Anda</label>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-xs">verified_user</span> Hak Akses Khusus
+          </span>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Role 1: Konsumen -->
+<div class="relative p-3.5 rounded-xl bg-surface-container-low transition-all duration-200 cursor-pointer flex items-start gap-3 shadow-sm" id="role-consumer" onclick="selectRole('consumer')">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">face</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 pr-6">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Konsumen (Penyewa)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-2">
+                Sewa busana adat untuk wisuda, resepsi pernikahan, karnaval, dan acara pentas budaya.
+              </p>
+</div>
+<!-- Selection indicator radio -->
+<div class="w-5 h-5 rounded-full bg-primary flex items-center justify-center shrink-0 self-center" id="radio-consumer">
+<div class="w-2 h-2 rounded-full bg-on-primary"></div>
+</div>
+</div>
+<!-- Role 2: Vendor -->
+<div class="relative p-3.5 rounded-xl bg-surface-container-lowest transition-all duration-200 cursor-pointer flex items-start gap-3 shadow-sm opacity-85" id="role-vendor" onclick="selectRole('vendor')">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">storefront</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 pr-6">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Vendor (Pemilik Sewa)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-2">
+                Buka sanggar sewa, atur katalog busana daerah, dan kelola booking se-Malang Raya.
+              </p>
+</div>
+<!-- Selection indicator radio -->
+<div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 self-center" id="radio-vendor">
+<div class="w-2 h-2 rounded-full bg-transparent"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Registration / Login Form -->
+<form class="flex flex-col gap-4 mt-1" id="auth-form" onsubmit="event.preventDefault(); handleFormSubmit();">
+<!-- Field 1: Nama Lengkap -->
+<div class="flex flex-col gap-1.5" id="field-name">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1" for="input-name">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">person</span>
+<span id="label-name-text">Nama Lengkap</span>
+</label>
+<div class="relative">
+<input class="w-full px-3.5 py-3 rounded-xl bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-low transition-colors" id="input-name" placeholder="cth. Siti Nurhaliza atau Sanggar Malang" required="" type="text">
+</div>
+</div>
+<!-- Field 2: Email / WhatsApp -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1" for="input-contact">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">contact_phone</span>
+            Nomor WhatsApp / Email Aktif
+          </label>
+<div class="relative">
+<input class="w-full px-3.5 py-3 rounded-xl bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-low transition-colors" id="input-contact" placeholder="cth. 08123456789 atau email@domain.id" required="" type="text">
+</div>
+</div>
+<!-- Field 3: Kata Sandi -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1" for="input-password">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">lock</span>
+              Kata Sandi
+            </label>
+<button class="hidden font-label-sm text-label-sm text-primary hover:underline" id="forgot-password-btn" type="button">
+              Lupa sandi?
+            </button>
+</div>
+<div class="relative flex items-center">
+<input class="w-full pl-3.5 pr-11 py-3 rounded-xl bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-low transition-colors" id="input-password" placeholder="Minimal 8 karakter terproteksi" required="" type="password">
+<button class="absolute right-3 text-on-surface-variant hover:text-on-surface p-1" onclick="togglePasswordVisibility()" type="button">
+<span class="material-symbols-outlined text-lg leading-none" id="eye-icon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Dynamic Vendor-Only Section (Animated show/hide) -->
+<div class="hidden flex flex-col gap-3.5 pt-2" id="vendor-fields">
+<!-- Vendor Badge Header -->
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-secondary-fixed/50">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wide">Profil Toko &amp; Sanggar Malang</span>
+</div>
+<span class="font-label-sm text-label-sm bg-secondary text-on-secondary px-2 py-0.5 rounded-full">Khusus Vendor</span>
+</div>
+<!-- Vendor Input: Nama Sanggar -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="input-business-name">Nama Usaha / Sanggar Rias</label>
+<input class="w-full px-3.5 py-3 rounded-xl bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-low transition-colors" id="input-business-name" placeholder="cth. Sanggar Busana Ken Dedes Malang" type="text">
+</div>
+<!-- Vendor Input: Lokasi Wilayah (Malang Raya Dropdown) -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="select-region">Wilayah Operasional Malang Raya</label>
+<div class="relative">
+<select class="w-full px-3.5 py-3 rounded-xl bg-surface-container text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:bg-surface-container-low transition-colors pr-10" id="select-region">
+<option value="klojen">Kota Malang (Klojen, Lowokwaru, Blimbing, Sukun, Kedungkandang)</option>
+<option value="batu">Kota Batu (Bumiaji, Junrejo, Batu)</option>
+<option value="kabupaten">Kabupaten Malang (Singosari, Kepanjen, Lawang, Pakis, dll.)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-3.5 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Vendor Input: Alamat Lengkap & Titik Fitting -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="input-address">Alamat Lengkap &amp; Titik Fitting</label>
+<textarea class="w-full px-3.5 py-2.5 rounded-xl bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-low transition-colors resize-none" id="input-address" placeholder="cth. Jl. Soekarno Hatta No. 45, Mojolangu, Kec. Lowokwaru" rows="2"></textarea>
+</div>
+</div>
+<!-- Role Permissions & Verification Notice -->
+<div class="flex items-start gap-2.5 p-3 rounded-xl bg-surface-container-high mt-1">
+<span class="material-symbols-outlined text-secondary text-lg shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug" id="role-explanation-text">
+            Sebagai <span class="font-semibold text-on-surface">Konsumen</span>, Anda mendapatkan akses sewa langsung dari ratusan sanggar, garansi kebersihan pakaian, dan jadwal fitting fleksibel.
+          </p>
+</div>
+<!-- Primary CTA Button -->
+<button class="w-full mt-2 py-3.5 rounded-xl bg-primary text-secondary-fixed flex items-center justify-center gap-2 shadow-md hover:bg-primary-container active:scale-[0.99] transition-all" id="btn-submit" type="submit">
+<span class="font-title-md text-title-md font-bold tracking-wide" id="btn-submit-text">Daftar Akun Sekarang</span>
+<span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative flex items-center justify-center py-2">
+<div class="w-full h-px bg-surface-variant"></div>
+<span class="absolute px-3 bg-surface-container-lowest font-body-sm text-body-sm text-on-surface-variant">
+          atau masuk lebih cepat dengan
+        </span>
+</div>
+<!-- Quick SSO Buttons -->
+<div class="grid grid-cols-2 gap-3">
+<!-- Google SSO -->
+<button class="w-full py-2.5 px-3 rounded-xl bg-surface-container flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors" onclick="handleQuickAuth('google')" type="button">
+<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24">
+<path d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.65v3h3.86c2.26-2.09 3.68-5.17 3.68-9.09z" fill="#4285F4"></path>
+<path d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z" fill="#34A853"></path>
+<path d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.13-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z" fill="#FBBC05"></path>
+<path d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-md text-label-md text-on-surface">Google</span>
+</button>
+<!-- WhatsApp Direct OTP SSO -->
+<button class="w-full py-2.5 px-3 rounded-xl bg-surface-container flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors" onclick="handleQuickAuth('whatsapp')" type="button">
+<span class="material-symbols-outlined text-tertiary text-lg" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="font-label-md text-label-md text-on-surface">WhatsApp</span>
+</button>
+</div>
+<!-- Bottom Switch & Legal Text -->
+<div class="flex flex-col items-center gap-2 text-center pt-2">
+<p class="font-body-md text-body-md text-on-surface">
+<span id="footer-prompt">Sudah punya akun RentaAdat?</span>
+<button class="font-title-md text-title-md text-primary font-bold hover:underline ml-1" id="toggle-mode-btn" onclick="toggleAuthMode()" type="button">
+            Masuk di sini
+          </button>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs leading-relaxed">
+          Dengan mendaftar, Anda menyetujui <a class="text-primary hover:underline" href="#">Ketentuan Layanan</a> serta <a class="text-primary hover:underline" href="#">Jaminan Kebersihan &amp; Keaslian</a> busana adat kami.
+        </p>
+</div>
+</div>
+<!-- Festive Heritage Trust Badge -->
+<div class="flex items-center justify-center gap-4 py-3 px-4 rounded-xl bg-surface-container text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">dry_cleaning</span>
+<span class="font-label-sm text-label-sm">Dry-Clean Higienis</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-outline-variant"></div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="font-label-sm text-label-sm">Deposit Terjamin</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-outline-variant"></div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="font-label-sm text-label-sm">Malang Raya Area</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let currentMode = 'register'; // 'register' or 'login'
+  let currentRole = 'consumer'; // 'consumer' or 'vendor'
+
+  function switchAuthTab(mode) {
+    currentMode = mode;
+    const tabRegister = document.getElementById('tab-register');
+    const tabLogin = document.getElementById('tab-login');
+    const fieldName = document.getElementById('field-name');
+    const vendorFields = document.getElementById('vendor-fields');
+    const btnSubmitText = document.getElementById('btn-submit-text');
+    const forgotPasswordBtn = document.getElementById('forgot-password-btn');
+    const footerPrompt = document.getElementById('footer-prompt');
+    const toggleModeBtn = document.getElementById('toggle-mode-btn');
+
+    if (mode === 'register') {
+      tabRegister.className = "w-1/2 py-2.5 rounded-lg text-center font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all duration-200";
+      tabLogin.className = "w-1/2 py-2.5 rounded-lg text-center font-label-lg text-label-lg text-on-surface-variant transition-all duration-200";
+      
+      fieldName.classList.remove('hidden');
+      forgotPasswordBtn.classList.add('hidden');
+      btnSubmitText.textContent = "Daftar Akun Sekarang";
+      footerPrompt.textContent = "Sudah punya akun RentaAdat?";
+      toggleModeBtn.textContent = "Masuk di sini";
+
+      if (currentRole === 'vendor') {
+        vendorFields.classList.remove('hidden');
+      }
+    } else {
+      tabLogin.className = "w-1/2 py-2.5 rounded-lg text-center font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all duration-200";
+      tabRegister.className = "w-1/2 py-2.5 rounded-lg text-center font-label-lg text-label-lg text-on-surface-variant transition-all duration-200";
+      
+      fieldName.classList.add('hidden');
+      vendorFields.classList.add('hidden');
+      forgotPasswordBtn.classList.remove('hidden');
+      btnSubmitText.textContent = "Masuk ke Akun";
+      footerPrompt.textContent = "Belum memiliki akun?";
+      toggleModeBtn.textContent = "Daftar baru";
+    }
+  }
+
+  function toggleAuthMode() {
+    switchAuthTab(currentMode === 'register' ? 'login' : 'register');
+  }
+
+  function selectRole(role) {
+    currentRole = role;
+    const roleConsumer = document.getElementById('role-consumer');
+    const roleVendor = document.getElementById('role-vendor');
+    const radioConsumer = document.getElementById('radio-consumer');
+    const radioVendor = document.getElementById('radio-vendor');
+    const vendorFields = document.getElementById('vendor-fields');
+    const roleNotice = document.getElementById('role-explanation-text');
+
+    if (role === 'consumer') {
+      roleConsumer.className = "relative p-3.5 rounded-xl bg-surface-container-low transition-all duration-200 cursor-pointer flex items-start gap-3 shadow-sm";
+      roleVendor.className = "relative p-3.5 rounded-xl bg-surface-container-lowest transition-all duration-200 cursor-pointer flex items-start gap-3 shadow-sm opacity-85";
+      
+      radioConsumer.className = "w-5 h-5 rounded-full bg-primary flex items-center justify-center shrink-0 self-center";
+      radioConsumer.innerHTML = '<div class="w-2 h-2 rounded-full bg-on-primary"></div>';
+      
+      radioVendor.className = "w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 self-center";
+      radioVendor.innerHTML = '<div class="w-2 h-2 rounded-full bg-transparent"></div>';
+
+      vendorFields.classList.add('hidden');
+      roleNotice.innerHTML = 'Sebagai <span class="font-semibold text-on-surface">Konsumen</span>, Anda mendapatkan akses sewa langsung dari ratusan sanggar, garansi kebersihan pakaian, dan jadwal fitting fleksibel.';
+    } else {
+      roleVendor.className = "relative p-3.5 rounded-xl bg-secondary-fixed/30 transition-all duration-200 cursor-pointer flex items-start gap-3 shadow-sm";
+      roleConsumer.className = "relative p-3.5 rounded-xl bg-surface-container-lowest transition-all duration-200 cursor-pointer flex items-start gap-3 shadow-sm opacity-85";
+
+      radioVendor.className = "w-5 h-5 rounded-full bg-secondary flex items-center justify-center shrink-0 self-center";
+      radioVendor.innerHTML = '<div class="w-2 h-2 rounded-full bg-on-secondary"></div>';
+
+      radioConsumer.className = "w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 self-center";
+      radioConsumer.innerHTML = '<div class="w-2 h-2 rounded-full bg-transparent"></div>';
+
+      if (currentMode === 'register') {
+        vendorFields.classList.remove('hidden');
+      }
+      roleNotice.innerHTML = 'Sebagai <span class="font-semibold text-on-surface">Vendor</span>, Anda memiliki akses Dasbor Mitra, katalog inventaris busana, pencatatan pesanan, dan penarikan deposit sewa.';
+    }
+  }
+
+  function togglePasswordVisibility() {
+    const pwdInput = document.getElementById('input-password');
+    const eyeIcon = document.getElementById('eye-icon');
+    if (pwdInput.type === 'password') {
+      pwdInput.type = 'text';
+      eyeIcon.textContent = 'visibility_off';
+    } else {
+      pwdInput.type = 'password';
+      eyeIcon.textContent = 'visibility';
+    }
+  }
+
+  function handleFormSubmit() {
+    const contact = document.getElementById('input-contact').value;
+    const action = currentMode === 'register' ? 'Pendaftaran' : 'Masuk';
+    alert(`${action} akun (${currentRole.toUpperCase()}) berhasil diproses untuk ${contact}! Mengalihkan ke halaman beranda RentaAdat Malang...`);
+  }
+
+  function handleQuickAuth(provider) {
+    alert(`Melanjutkan otentikasi cepat via ${provider.toUpperCase()} untuk peran ${currentRole.toUpperCase()}...`);
+  }
+</script></main>
+
+</body></html>

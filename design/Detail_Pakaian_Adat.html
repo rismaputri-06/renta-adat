@@ -1,0 +1,535 @@
+<!DOCTYPE html><html class="h-full" lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><title>RentaAdat</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#acf4a4", "surface-bright": "#fcf9f8", "secondary-fixed": "#ffe08e", "on-error-container": "#93000a", "on-background": "#1b1c1c", "on-surface-variant": "#574142", "on-tertiary-fixed-variant": "#0c5216", "outline-variant": "#debfbf", "background": "#fcf9f8", "surface-container-lowest": "#ffffff", "surface-tint": "#a93441", "on-primary-container": "#ff9da0", "surface-variant": "#e5e2e1", "secondary-container": "#fed255", "inverse-surface": "#303030", "on-primary-fixed-variant": "#881c2b", "primary-fixed": "#ffdada", "on-tertiary": "#ffffff", "on-secondary-fixed-variant": "#584400", "inverse-primary": "#ffb3b4", "error-container": "#ffdad6", "primary-container": "#8b1e2d", "on-tertiary-fixed": "#002203", "surface-container": "#f0eded", "on-primary-fixed": "#40000b", "on-tertiary-container": "#84c97e", "surface-container-highest": "#e5e2e1", "on-primary": "#ffffff", "surface-container-high": "#eae7e7", "on-error": "#ffffff", "outline": "#8b7171", "tertiary-container": "#0f5518", "inverse-on-surface": "#f3f0ef", "primary": "#6b0119", "secondary-fixed-dim": "#ecc246", "primary-fixed-dim": "#ffb3b4", "error": "#ba1a1a", "surface": "#fcf9f8", "on-surface": "#1b1c1c", "on-secondary-fixed": "#241a00", "on-secondary-container": "#735a00", "on-secondary": "#ffffff", "secondary": "#755b00", "surface-container-low": "#f6f3f2", "tertiary-fixed-dim": "#91d78a", "tertiary": "#003c0a", "surface-dim": "#dcd9d9" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin-desktop": "3rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-2xl": "3rem", "space-xl": "2rem", "gutter": "1rem", "margin-tablet": "2rem", "space-md": "1rem", "gutter-tablet": "1.5rem", "margin": "1rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "price-headline": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"] }, "fontSize": { "price-headline": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "800" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-full antialiased"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(107,1,25,0.05)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="Kembali" class="w-11 h-11 -ml-2 flex items-center justify-center text-on-surface hover:text-primary transition-colors min-h-[44px] min-w-[44px]" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Logo RentaAdat" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqA9VYoDG79IV2HtoxsqLG3crrAubaQcxmx_x3ditzFYRkF2DKn-2g2KDwBM_E3rvwIK0foYoU6R0Z6zSYm_G8e4RvvVOllSYjemWrhC6wyNRYPowBwnxdRL7VNVvckreJdcfm05lj7gZkNCgT2jKizdvbiUqRucQtWKkUUEbARpK_HoYtxs2-XtWoaG7arG_bWeQTvmxKhYMu1EGr9_q0zVRjzAJ5hscmLaLkDYZHJLs3W76x12KZ"><h1 class="font-title-md text-title-md text-on-surface line-clamp-1">Detail Pakaian Adat</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Bagikan" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">share</span></button><div class="w-9 h-9 rounded-full ring-2 ring-secondary-container/60 overflow-hidden flex items-center justify-center shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp72d7AfaK5rYmv8xs_JYdKBssKI5a1o0JEV9-1-pYr0I-HFvT3CXqzQuKFP7Q1R8XWjfCYYrnIp9jOnqkNKaOaMqQDuwqtb910EZlDXwLh1-X0r7MvRUZwCfOpYltR2wnRocY386-gIDNeBF_DqFFNcUF_1QXN3ANNct0HU58ZZjHHOgevidirzBwSnKbS4OFmrTJ8Pr3iOwRXpPLU2AlqlwbfxmWDWS_G-i7SlU"></div></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full pb-28">
+<!-- Visual Top Media & Breadcrumb -->
+<section class="relative w-full overflow-hidden bg-surface-container-low">
+<div class="relative w-full aspect-[4/5] max-h-[460px] overflow-hidden">
+<!-- Main Carousel Viewer -->
+<div class="flex w-full h-full transition-transform duration-300 ease-out" id="carouselTrack">
+<div class="w-full h-full flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Close up photograph of a luxurious traditional Javanese Kebaya Bludru made of deep black velvet with intricate gold metallic embroidery, gold button accents, placed on a high-end dressform in an authentic warm Malang heritage boutique studio, warm amber ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi5xmxa0cjbqg5AfXGQnukYn_x5IE6IS6RXg6tXYYhqyr62jJM9RrKT2qYUFad5-b9jKeNVFim4nRXQIGncu5Z-_AE54KgEvQJP-jrkNbhfEN4yq92rIfkbtBefWWC167hZVFx-aQTa1IxRJRoCcGVl8IiRzWtmsU9e4LFjH9So21NlYOOgvrcKFgBLDR7oaBjDmBO274M3ezo3t0eaHtakDFerjj7SLOcYVQXfRs">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/40 via-transparent to-transparent"></div>
+</div>
+<div class="w-full h-full flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Macro detail shot of gold thread embroidery craftsmanship on deep black velvet Javanese attire, displaying traditional East Javanese floral patterns with sparkling golden sequins, warm soft light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpz4uOzdybsdxvESLP-sjRPG-dzPkJDl57QI5v2Tf29R66IxYr0bMcksYKQrqRoW25N7ybQE8cbZhkmoh9hrwJtc7rLGEe8YyEGp1-YuWu5Cm3YaROqapn6nWwz05aFQ3YxCx6C--6_O1QKIfnkmOlEGG_zdODWTEsmMNsl4KO7CY_WaBcN6KkfHKIzrPZeGO5cDj22_gw9IBAuCYQ6m62hGRMIYw87JCWk-lrafY">
+</div>
+<div class="w-full h-full flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Full body studio portrait of an Indonesian woman wearing an authentic black velvet Kebaya Malangan paired with neatly folded Sidomukti brown batik sarong and three-tier vintage gold brooch, cultural prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8DdN8-B4yuAJMFWfKIlowlCMZF3mlFu0_VsxpNhBfA_KnmEhPFFhzBw5GUfbj6uxlsstHBa6Rg61wL5nbP6OHZhEL1IOzrXWgqFOvRKvITpuSzTkEYDSZMaPo2lV5LMCxBNHqgL0OnLxAljn-m_NOW7rDtb2fSj8YwQ1rBgnNS1Lvj1_YfxDmG8G1lxUUPz3o2xS05POhYEZgurUfiZJaPvnM-TYHZQ9GEfYvx7g">
+</div>
+<div class="w-full h-full flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Neatly flat-laid complete rental set containing black velvet kebaya top, Sidomukti batik jarik, triple-tier golden brooch, matching inner cuff, and traditional embellished velvet slippers arranged on clean warm linen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCprVmVA2LiI7NEIOWzzaVGEIEhICDzzBfBvdkdmAPADVVQRUr-0SYadetN_-A4gAB3F4Ci3NphgLGnJGDFw8lHeM7c1RTNHQ3tYa5PN_PQKSPVWO8BqpO7M7dgaocisRtzQZdffNEGbjkp9HtTuLt14GuOh_Sxw5UGHZkAk42Y5nZ5vWr02wN5XrdxWSfej1R1_fCU-KSIiYnD89qiO0I6KYj7vx9bKkuksyLhukY">
+</div>
+</div>
+<!-- Floating Badges Top Layer -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm font-label-sm text-label-sm text-primary tracking-wide font-semibold">
+<span class="material-symbols-outlined text-[14px]">local_florist</span>
+          Adat Jawa Malangan
+        </span>
+<button aria-label="Simpan ke Favorit" class="pointer-events-auto w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm flex items-center justify-center text-primary active:scale-95 transition-transform" id="wishlistBtn">
+<span class="material-symbols-outlined text-[20px] transition-colors" id="heartIcon">favorite_border</span>
+</button>
+</div>
+<!-- Carousel Pagination Counter Overlay -->
+<div class="absolute bottom-4 right-4 px-2.5 py-1 rounded-full bg-inverse-surface/75 text-inverse-on-surface backdrop-blur-sm font-label-sm text-label-sm font-medium flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[13px]">photo_library</span>
+<span id="carouselCounter">1 / 4</span>
+</div>
+<!-- Live Availability Floating Tag Bottom Left -->
+<div class="absolute bottom-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+        Status: Tersedia (Ready)
+      </div>
+</div>
+<!-- Thumbnail Selector Carousel -->
+<div class="px-gutter py-3 flex gap-2.5 overflow-x-auto no-scrollbar">
+<button class="thumb-btn flex-shrink-0 w-14 h-14 rounded-lg overflow-hidden ring-2 ring-primary transition-all opacity-100" data-index="0" onclick="setSlide(0)">
+<img class="w-full h-full object-cover" data-alt="Thumbnail 1: Set kebaya bludru hitam sulam emas tampak depan utuh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClKIjCS5zeEaXAKqew0a3F5ySC66inzu4Yb2Sum0oUB9X_xA5KFih4agFaUh40y1wN36tnNftRYGvVoKPve8btX6UJxd8wCOJVtNxaPrDf9XFLCwUtMIUASwoTOWZUJKqbpjeH-x9hTFuKfv4LGorZx8dp_C5WwAlR_J_jNMdZM-T0BOW7gY-qUVW-aszoyeQqVLqAZ877xuh93CRzcWuVzKS_gvX0OMzVHOvUPxc">
+</button>
+<button class="thumb-btn flex-shrink-0 w-14 h-14 rounded-lg overflow-hidden ring-1 ring-surface-variant transition-all opacity-60 hover:opacity-90" data-index="1" onclick="setSlide(1)">
+<img class="w-full h-full object-cover" data-alt="Thumbnail 2: Detail sulaman emas benang premium kebaya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxxWU1EblqRlDrEIvXwga1x_YTdOgK_ho5IK7NIWG_AtTzxzQW6s7NKvRuIikbluw2Wn2b9TKRZ1abGOqOJ-Ts97CtuIID5oh10MAIMSCJK7ShSYvG7NFjAnfBdtdUROtdQdi_QauaHfWseln7s-Bl2c-4EkLWoqkdM3yDTRYKRggbdvmkLj6IdBuubwBip7QvEL-sPjlPowteUWOdKMRJmO5Iw5FQ8qzGw8xzl5c">
+</button>
+<button class="thumb-btn flex-shrink-0 w-14 h-14 rounded-lg overflow-hidden ring-1 ring-surface-variant transition-all opacity-60 hover:opacity-90" data-index="2" onclick="setSlide(2)">
+<img class="w-full h-full object-cover" data-alt="Thumbnail 3: Model mengenakan pakaian adat Jawa Timur Malangan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhwVJKZXE5XTPMGunCilsqMdUypv8tBqKtrRVe-ZP4PNRwLnvQZ23civ1FD2nfjE0YErtfxMDE_TGtH8x1roSXF0Ecu1x274tz5sgKs-nzIofGr2vQoiJlJD4vXiJ-VGC1N24t62sr7iMf3F3AF7f8o5GtxqsFmOBzZeJhLQ_1E8YQyhz-lQjLelas5McgP5z0iDyD6oW1_36UBN0q_WLEEKeGoZKiba1Ma7LLGzw">
+</button>
+<button class="thumb-btn flex-shrink-0 w-14 h-14 rounded-lg overflow-hidden ring-1 ring-surface-variant transition-all opacity-60 hover:opacity-90" data-index="3" onclick="setSlide(3)">
+<img class="w-full h-full object-cover" data-alt="Thumbnail 4: Kelengkapan aksesori paket bros dan selop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGAstZ8vIs0TjTakZaePZB3-2hS7TBV3rvFxeM2j0wejFBa3f9sXV87THwvZ4-T8C62zKEUhE5QPLjc3xMS6aWMjx_32UrdsYveI5YoF__5eWbghDdtnjmjxDQH_0Uw-SapXfW3LO8njU0r5_HbeoRaAn-saJ4eSvy-ydFbF5h4d65fUVeXnn4VudfUm0KNKCY4RHy2-mVhDIzye6vt5DNhVx_hSys2JV_Aihj0cY">
+</button>
+</div>
+</section>
+<!-- Title & Rating & Price -->
+<section class="px-gutter pt-3 pb-4 flex flex-col gap-2">
+<!-- Breadcrumb Micro Category & Rating -->
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span>Busana Wisuda &amp; Budaya</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary font-medium">Kota Malang</span>
+</div>
+<div class="flex items-center gap-1 bg-secondary-fixed/50 px-2 py-0.5 rounded-full text-on-secondary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[15px] text-secondary fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold">4.9</span>
+<span class="text-on-surface-variant font-normal">(48 ulasan)</span>
+</div>
+</div>
+<!-- Product Title -->
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-extrabold tracking-tight">
+      Set Kebaya Bludru Hitam Malangan Sulam Benang Emas Premium
+    </h2>
+<!-- Price Tag Component -->
+<div class="flex items-baseline gap-2 pt-1">
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary font-black">Rp125.000</span>
+<span class="text-body-md font-body-md text-on-surface-variant">/ hari</span>
+<span class="ml-auto inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed/30 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+        Bebas Cuci
+      </span>
+</div>
+</section>
+<!-- Batik Divider Ornament -->
+<div class="px-gutter py-1">
+<div class="w-full h-2 flex items-center justify-center opacity-30 text-outline">
+<svg class="w-full h-2" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line stroke="currentColor" stroke-dasharray="6 8" stroke-width="1.5" x1="0" x2="100%" y1="1" y2="1"></line>
+</svg>
+</div>
+</div>
+<!-- Vendor Verified Card Banner -->
+<section class="px-gutter py-2">
+<a class="block p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors shadow-sm" href="javascript:void(0)">
+<div class="flex items-start gap-3">
+<!-- Vendor Avatar -->
+<div class="relative shrink-0">
+<div class="w-13 h-13 rounded-full bg-surface-container-highest overflow-hidden w-12 h-12 flex items-center justify-center shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Traditional Indonesian boutique boutique storefront logo named Sanggar Ken Dedes Malang featuring classic Javanese golden archway motif and warm tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZp82-8rh4XnIPv98Acwer2MKGcmP3M7tBWFxbq2u3njjtHiGV7AfpXWygPB8SeVjnMK5eH7xDCjE007K0Ri-HauGCy7bYMD0f5pwzIc-irjzoziDw9wCfcXxrNW6oTDp4eVfb4jjM_hHbsEzXtAgumS-J-I4GHIIqRetiUAkfUCAnwZ5ENgRCr1iCFBcO7mmxUoBuFPu25pOUbDRon07uElCwrYNURaSguKHC1lQ">
+</div>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+</div>
+</div>
+<!-- Vendor Info -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<h3 class="font-title-md text-title-md text-on-surface font-bold truncate">Sanggar Ken Dedes Malang</h3>
+<span class="material-symbols-outlined text-outline text-[18px]">chevron_right</span>
+</div>
+<div class="inline-flex items-center gap-1 px-1.5 py-0.5 mt-0.5 rounded bg-surface-container-highest text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[11px]">workspace_premium</span>
+            Verified Vendor Malang Raya
+          </div>
+<p class="text-body-sm font-body-sm text-on-surface-variant flex items-center gap-1 mt-1 truncate">
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0">near_me</span>
+            Jl. Ijen No. 42, Klojen, Kota Malang <span class="font-medium text-on-surface">(2.4 km)</span>
+</p>
+<div class="flex items-center gap-2 mt-1.5 pt-1.5 text-body-sm font-body-sm text-on-surface-variant">
+<span class="inline-flex items-center gap-1 text-tertiary-container font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+              Balas cepat (~15 menit)
+            </span>
+<span>•</span>
+<span>99% pesanan terlayani</span>
+</div>
+</div>
+</div>
+</a>
+</section>
+<!-- Pilihan Ukuran & Info Stok Live -->
+<section class="px-gutter pt-4 pb-2">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Pilih Ukuran</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(Stok Live)</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" onclick="toggleModal('sizeModal')">
+<span class="material-symbols-outlined text-[16px]">straighten</span>
+        Panduan Ukuran
+      </button>
+</div>
+<!-- Size Selector Chips Grid -->
+<div class="grid grid-cols-4 gap-2.5">
+<!-- S -->
+<button class="size-chip p-2.5 rounded-xl bg-surface-container-lowest text-center flex flex-col items-center justify-center shadow-sm active:scale-95 transition-all" onclick="selectSize(this, 'S', 1)">
+<span class="font-title-md text-title-md font-bold text-on-surface">S</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">1 tersisa</span>
+</button>
+<!-- M (Active Default) -->
+<button class="size-chip p-2.5 rounded-xl bg-primary text-on-primary text-center flex flex-col items-center justify-center shadow-md active:scale-95 transition-all" onclick="selectSize(this, 'M', 3)">
+<span class="font-title-md text-title-md font-bold">M</span>
+<span class="font-label-sm text-label-sm text-on-primary-container mt-0.5">3 tersisa</span>
+</button>
+<!-- L -->
+<button class="size-chip p-2.5 rounded-xl bg-surface-container-lowest text-center flex flex-col items-center justify-center shadow-sm active:scale-95 transition-all" onclick="selectSize(this, 'L', 2)">
+<span class="font-title-md text-title-md font-bold text-on-surface">L</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">2 tersisa</span>
+</button>
+<!-- XL (Disabled / Out of Stock) -->
+<button class="p-2.5 rounded-xl bg-surface-variant text-center flex flex-col items-center justify-center opacity-60 cursor-not-allowed" disabled="">
+<span class="font-title-md text-title-md font-bold text-on-surface line-through">XL</span>
+<span class="font-label-sm text-label-sm text-error mt-0.5">Stok habis</span>
+</button>
+</div>
+<div class="mt-2.5 px-3 py-2 rounded-lg bg-surface-container flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Ukuran terpilih: <strong class="text-on-surface font-bold" id="selectedSizeLabel">M (Standar Wanita Malang)</strong></span>
+<span class="font-label-sm text-label-sm text-tertiary-container font-semibold">Siap Di-Fitting</span>
+</div>
+</section>
+<!-- Deskripsi Produk -->
+<section class="px-gutter py-3">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">description</span>
+        Deskripsi Pakaian
+      </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Kebaya berbahan dasar <strong>beludru premium stretch lembut</strong> yang tidak panas saat dikenakan seharian. Dikerjakan dengan jahitan bordir manual benang emas khas Jawa Timur bernuansa royal Solo Putri - Malangan. 
+      </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">
+          🎓 Wisuda UB / UM / UMM
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">
+          🏛️ Festival Budaya &amp; Kirab
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">
+          💍 Resepsi Pernikahan Adat
+        </span>
+</div>
+</div>
+</section>
+<!-- Kelengkapan Aksesori (Checklist Card) -->
+<section class="px-gutter py-2">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">inventory_2</span>
+          Kelengkapan Paket Sewa
+        </h3>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold">5 Item Lengkap</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant -mt-1">
+        Seluruh kelengkapan telah disterilisasi &amp; siap pakai tanpa biaya laundry tambahan.
+      </p>
+<ul class="flex flex-col gap-2.5 pt-1">
+<li class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md font-semibold text-on-surface">1x Atasan Kebaya Bludru Hitam</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sulam bordir emas manual, kancing kait kokoh</p>
+</div>
+</li>
+<li class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md font-semibold text-on-surface">1x Kain Jarik Batik Tulis / Cap Halus</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Motif Sidomukti / Parang Barong (wiron rapi berperekat)</p>
+</div>
+</li>
+<li class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md font-semibold text-on-surface">1x Bros Dada Susun Tiga</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Warna emas antik berhias batu sintetis klasik</p>
+</div>
+</li>
+<li class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md font-semibold text-on-surface">1x Manset Spandek Premium</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Senada warna kulit/hitam (opsional untuk pengguna hijab)</p>
+</div>
+</li>
+<li class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md font-semibold text-on-surface">1x Pasang Selop Pengantin / Wisuda</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bahan bludru payet emas (bebas pilih size 37 - 41 saat fitting)</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<!-- Ketentuan Sewa Vendor (Aturan Transparan) -->
+<section class="px-gutter py-3">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">policy</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Ketentuan &amp; Syarat Sewa</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant -mt-1">
+        Komitmen saling menjaga busana warisan leluhur dengan rasa aman dan keterbukaan.
+      </p>
+<div class="grid grid-cols-1 gap-2.5 pt-1">
+<!-- Item 1: Jaminan Identitas -->
+<div class="p-3 rounded-lg bg-surface-container flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">badge</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Jaminan Identitas Resmi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Wajib menunjukkan dan menitipkan <strong>1 lembar KTP asli</strong> atau <strong>KTM aktif mahasiswa</strong> (khusus Malang Raya) saat serah terima pakaian di sanggar.
+            </p>
+</div>
+</div>
+<!-- Item 2: DP & Deposit -->
+<div class="p-3 rounded-lg bg-surface-container flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">account_balance_wallet</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Deposit Keamanan Sewa</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Uang jaminan sewa (deposit) <strong>Rp100.000</strong> diserahkan saat pengambilan busana dan akan dikembalikan utuh via transfer langsung setelah kostum dikembalikan secara lengkap.
+            </p>
+</div>
+</div>
+<!-- Item 3: Aturan Pembatalan -->
+<div class="p-3 rounded-lg bg-surface-container flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">event_busy</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Kebijakan Pembatalan Fleksibel</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Pembatalan hingga <strong>H-3</strong> dari tanggal sewa: pengembalian dana 100%. Pembatalan pada <strong>H-1</strong> dikenakan kompensasi sewa sebesar 50%.
+            </p>
+</div>
+</div>
+</div>
+<!-- Catatan Khusus Penting -->
+<div class="p-3 rounded-lg bg-secondary-fixed/30 text-on-secondary-container flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">verified_user</span>
+<p class="font-body-sm text-body-sm font-medium leading-tight">
+<strong>Perlindungan Pemakai:</strong> Keausan wajar karena pemakaian normal (kerutan kain atau lipatan wiron) tidak otomatis menjadi dasar pemotongan deposit sewa.
+        </p>
+</div>
+</div>
+</section>
+<!-- Location & Pick-up Preview -->
+<section class="px-gutter pt-2 pb-4">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">store</span>
+          Lokasi Pengambilan &amp; Fitting
+        </h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Klojen, Kota Malang</span>
+</div>
+<!-- Static Map Tile -->
+<div class="w-full h-32 rounded-lg bg-cover bg-center relative overflow-hidden flex items-end p-2.5 shadow-inner" data-location="Jl. Ijen No. 42, Klojen, Kota Malang, Jawa Timur" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEQ4wc0_xIKgJ-g09FwkwT6KAY35Avqq3e7FpMOZ85wE4Ee_g0xdIQMu8Su6X153z3swtLAdz-9VAH0XXrrpOpOdx7b23cxQQG2UbxWFaD3Eh-FADBiI6x2DZ3-ed2DHV25zqvEm8-SHZ-d-pogTK9UsSHuJoXU4r9aWe2O2BzYNELKXoNcqNv6mK9dE1HX33ZAwaeSEo1dZdhb1k26HdLrTTH3sMLUhZ8D-XSxCc');">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="relative flex items-center gap-2 text-inverse-on-surface">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">location_on</span>
+<span class="font-label-md text-label-md font-semibold drop-shadow">Sanggar Ken Dedes • Buka 08.00 - 20.00</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+          Penyedia menyediakan layanan fitting langsung di sanggar sebelum hari H.
+        </div>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom Bar Action -->
+<aside class="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(107,1,25,0.08)] pb-safe">
+<div class="max-w-[480px] mx-auto px-gutter py-3 flex items-center justify-between gap-3">
+<!-- Price Summary -->
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Total Estimasi Sewa</span>
+<div class="flex items-baseline gap-1">
+<span class="font-price-headline text-price-headline text-primary font-extrabold tracking-tight">Rp125.000</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ hari</span>
+</div>
+</div>
+<!-- Action Primary CTA -->
+<div class="flex items-center gap-2">
+<button aria-label="Tanya Sanggar via Chat" class="w-12 h-12 rounded-xl bg-surface-container text-primary flex items-center justify-center hover:bg-surface-variant transition-colors min-h-[48px] min-w-[48px]" onclick="handleChatVendor()">
+<span class="material-symbols-outlined text-[22px]">chat_bubble</span>
+</button>
+<button class="h-12 px-6 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md hover:shadow-lg active:scale-95 transition-all min-h-[48px]" onclick="handleBooking()">
+<span>Sewa Sekarang</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Modal Dialog: Panduan Ukuran Kebaya (Hidden by default) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4 hidden transition-opacity" id="sizeModal">
+<div class="w-full max-w-[460px] bg-surface-container-lowest rounded-t-2xl sm:rounded-2xl p-5 shadow-2xl flex flex-col gap-4 max-h-[85vh] overflow-y-auto">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">square_foot</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Panduan Ukuran Busana</h3>
+</div>
+<button aria-label="Tutup" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="toggleModal('sizeModal')">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Ukuran kebaya beludru menggunakan standar wanita Indonesia. Kain bersifat sedikit stretch (~2-3 cm).
+      </p>
+<div class="overflow-x-auto rounded-xl bg-surface-container-low p-2">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="text-on-surface-variant border-none">
+<th class="p-2 font-bold">Size</th>
+<th class="p-2 font-bold">Lingkar Dada</th>
+<th class="p-2 font-bold">Lingkar Pinggang</th>
+<th class="p-2 font-bold">Panjang Jarik</th>
+</tr>
+</thead>
+<tbody class="text-on-surface divide-none">
+<tr class="bg-surface-container-lowest rounded-lg">
+<td class="p-2 font-bold text-primary">S</td>
+<td class="p-2">84 - 88 cm</td>
+<td class="p-2">68 - 72 cm</td>
+<td class="p-2">95 cm</td>
+</tr>
+<tr class="bg-primary/10 rounded-lg">
+<td class="p-2 font-bold text-primary">M</td>
+<td class="p-2 font-semibold">89 - 94 cm</td>
+<td class="p-2 font-semibold">73 - 78 cm</td>
+<td class="p-2 font-semibold">98 cm</td>
+</tr>
+<tr class="bg-surface-container-lowest rounded-lg">
+<td class="p-2 font-bold text-primary">L</td>
+<td class="p-2">95 - 102 cm</td>
+<td class="p-2">79 - 85 cm</td>
+<td class="p-2">100 cm</td>
+</tr>
+<tr class="bg-surface-container-lowest rounded-lg opacity-60">
+<td class="p-2 font-bold text-outline">XL</td>
+<td class="p-2">103 - 110 cm</td>
+<td class="p-2">86 - 92 cm</td>
+<td class="p-2">102 cm</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-3 rounded-lg bg-surface-container text-body-sm font-body-sm text-on-surface-variant flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">info</span>
+<span>Ragu dengan ukuranmu? Kamu dapat meminta <strong>fitting gratis</strong> di Sanggar Ken Dedes maksimal H-1 sebelum acara.</span>
+</div>
+<button class="w-full py-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold" onclick="toggleModal('sizeModal')">
+        Mengerti, Pilih Ukuran
+      </button>
+</div>
+</div>
+<!-- Toast Notification Feedback -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 px-4 py-2.5 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md shadow-xl flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300 z-50" id="actionToast">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+<span id="toastMessage">Pakaian ditambahkan ke Favorit</span>
+</div>
+</div>
+<script>
+  let currentSlide = 0;
+  const totalSlides = 4;
+  let selectedSize = 'M';
+
+  function setSlide(index) {
+    currentSlide = index;
+    const track = document.getElementById('carouselTrack');
+    const counter = document.getElementById('carouselCounter');
+    if (track) {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+    if (counter) {
+      counter.textContent = `${currentSlide + 1} / ${totalSlides}`;
+    }
+    
+    // Update thumbnail indicators
+    document.querySelectorAll('.thumb-btn').forEach((btn, idx) => {
+      if (idx === index) {
+        btn.classList.add('ring-2', 'ring-primary', 'opacity-100');
+        btn.classList.remove('opacity-60', 'ring-1', 'ring-surface-variant');
+      } else {
+        btn.classList.remove('ring-2', 'ring-primary', 'opacity-100');
+        btn.classList.add('opacity-60', 'ring-1', 'ring-surface-variant');
+      }
+    });
+  }
+
+  function selectSize(btnElement, size, stock) {
+    selectedSize = size;
+    const label = document.getElementById('selectedSizeLabel');
+    if (label) {
+      label.textContent = `${size} (${stock} unit siap sewa)`;
+    }
+
+    document.querySelectorAll('.size-chip').forEach(chip => {
+      chip.className = "size-chip p-2.5 rounded-xl bg-surface-container-lowest text-center flex flex-col items-center justify-center shadow-sm active:scale-95 transition-all";
+      const spanTitle = chip.querySelector('span:first-child');
+      const spanSub = chip.querySelector('span:last-child');
+      if (spanTitle) spanTitle.className = "font-title-md text-title-md font-bold text-on-surface";
+      if (spanSub) spanSub.className = "font-label-sm text-label-sm text-on-surface-variant mt-0.5";
+    });
+
+    btnElement.className = "size-chip p-2.5 rounded-xl bg-primary text-on-primary text-center flex flex-col items-center justify-center shadow-md active:scale-95 transition-all";
+    const activeTitle = btnElement.querySelector('span:first-child');
+    const activeSub = btnElement.querySelector('span:last-child');
+    if (activeTitle) activeTitle.className = "font-title-md text-title-md font-bold text-on-primary";
+    if (activeSub) activeSub.className = "font-label-sm text-label-sm text-on-primary-container mt-0.5";
+  }
+
+  function toggleModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    if (modal.classList.contains('hidden')) {
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    } else {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById('actionToast');
+    const toastMsg = document.getElementById('toastMessage');
+    if (toast && toastMsg) {
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2400);
+    }
+  }
+
+  // Wishlist Toggle
+  const wishlistBtn = document.getElementById('wishlistBtn');
+  let isFavorited = false;
+  if (wishlistBtn) {
+    wishlistBtn.addEventListener('click', () => {
+      isFavorited = !isFavorited;
+      const icon = document.getElementById('heartIcon');
+      if (icon) {
+        if (isFavorited) {
+          icon.textContent = 'favorite';
+          icon.style.fontVariationSettings = "'FILL' 1";
+          icon.classList.add('text-primary');
+          showToast('Disimpan ke Daftar Favorit!');
+        } else {
+          icon.textContent = 'favorite_border';
+          icon.style.fontVariationSettings = "'FILL' 0";
+          icon.classList.remove('text-primary');
+          showToast('Dihapus dari Favorit');
+        }
+      }
+    });
+  }
+
+  function handleBooking() {
+    showToast(`Melanjutkan reservasi ukuran ${selectedSize}...`);
+  }
+
+  function handleChatVendor() {
+    showToast('Membuka percakapan dengan Sanggar Ken Dedes...');
+  }
+</script></main>
+
+</body></html>
